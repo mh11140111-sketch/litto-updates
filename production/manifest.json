@@ -1,8 +1,8 @@
 {
   "channel": "production",
-  "version": "2.6",
-  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.6_CUMULATIVE_UPDATE_PATCH.zip",
-  "sha256": "27475587b91c8d1b37ac27b5d6cdf5b80da7f4acc1344920386228ca4a4e2700",
-  "notes": "LITTO MEMBER 2.6 cumulative update. Includes shared application and UI changes. Preserves existing member executable, updater and personal data. Back up existing files before replacing.",
+  "version": "2.6.1",
+  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.6.1_CUMULATIVE_PATCH.zip",
+  "sha256": "f778c28fada0bdc8402f66be52dfbad25a162b05c22f0de410299ff2ea9e5fd2",
+  "notes": "LITTO MEMBER 2.6.1 cumulative update. Search start handling, KOSPI/KOSDAQ turnover handling, shared UI parity and cache refresh. Preserves existing member executable, updater and personal data. Back up existing files before replacing.",
   "replacements": []
 }
