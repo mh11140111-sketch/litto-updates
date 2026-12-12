@@ -1,8 +1,8 @@
 {
   "channel": "production",
-  "version": "2.4",
-  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.4_CUMULATIVE_UPDATE_PATCH.zip",
-  "sha256": "34d4ac930b3d4a5a45d9517aaf6e66330ccabfffe8587fdff72bf0d2a399d9c8",
-  "notes": "LITTO MEMBER 2.4 cumulative update. Includes member UI and desktop/night modules. Apply only to compatible LITTO MEMBER installations; back up existing files before replacing.",
+  "version": "2.6",
+  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.6_CUMULATIVE_UPDATE_PATCH.zip",
+  "sha256": "27475587b91c8d1b37ac27b5d6cdf5b80da7f4acc1344920386228ca4a4e2700",
+  "notes": "LITTO MEMBER 2.6 cumulative update. Includes shared application and UI changes. Preserves existing member executable, updater and personal data. Back up existing files before replacing.",
   "replacements": []
 }
