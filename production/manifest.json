@@ -1,8 +1,8 @@
 {
   "channel": "production",
-  "version": "2.6.1",
-  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.6.1_CUMULATIVE_PATCH.zip",
-  "sha256": "f778c28fada0bdc8402f66be52dfbad25a162b05c22f0de410299ff2ea9e5fd2",
-  "notes": "LITTO MEMBER 2.6.1 cumulative update. Search start handling, KOSPI/KOSDAQ turnover handling, shared UI parity and cache refresh. Preserves existing member executable, updater and personal data. Back up existing files before replacing.",
+  "version": "2.7",
+  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.7_CUMULATIVE_PATCH.zip",
+  "sha256": "eb34976220cfd3fcc944ffa6ca04eb2ca9983ba53a06f6c0513a2848bd4f9ff8",
+  "notes": "LITTO MEMBER 2.7 cumulative update: market briefing, search speed improvements, TOP5 risk and performance, limit-up robot fixes, and HOTNOW native popup. Preserves existing member executable, updater, authentication and personal data. Back up existing files before replacing.",
   "replacements": []
 }
