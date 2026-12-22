@@ -1,8 +1,8 @@
 {
   "channel": "production",
-  "version": "2.7",
-  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.7_CUMULATIVE_PATCH.zip",
-  "sha256": "eb34976220cfd3fcc944ffa6ca04eb2ca9983ba53a06f6c0513a2848bd4f9ff8",
-  "notes": "LITTO MEMBER 2.7 cumulative update: market briefing, search speed improvements, TOP5 risk and performance, limit-up robot fixes, and HOTNOW native popup. Preserves existing member executable, updater, authentication and personal data. Back up existing files before replacing.",
+  "version": "2.8",
+  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.8_CUMULATIVE_PATCH.zip",
+  "sha256": "b9f9e8ea8521a886b4601641ce2974883072b0cc3d0dc8b865fa6a2b892a76d0",
+  "notes": "LITTO MEMBER 2.8 cumulative update: all 2.7 features plus HTS chart and orderbook speed, minute B/S repairs, live big-chart candles, orderbook minute rollover, and HOTNOW toolbar and logo. Preserves member executable, updater, authentication and personal data.",
   "replacements": []
 }
