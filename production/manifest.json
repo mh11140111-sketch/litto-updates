@@ -1,8 +1,8 @@
 {
   "channel": "production",
-  "version": "2.9",
-  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.9_CUMULATIVE_PATCH.zip",
-  "sha256": "6db23bb1fd49e3cc86b712c1556cf6b75d1eb8dbb6572f36edaad6b557baea92",
-  "notes": "LITTO MEMBER 2.9 cumulative update: genuine F-zone 3-minute chart page sharing, cold chart loading and timeframe cache, scan 10 minutes and REST rank 30 seconds, 15:00/15:30 administrator TOP5 read-only sync and official results. Preserves member executable, updater, local credentials and personal data.",
+  "version": "2.9.1",
+  "patch_url": "https://raw.githubusercontent.com/mh11140111-sketch/litto-updates/main/production/LITTO_MEMBER_2.9.1_CUMULATIVE_PATCH.zip",
+  "sha256": "ca396d303faa077083e1a9289a0dd866dea2c52297a71b4c7c90521f9f3c9fb3",
+  "notes": "LITTO MEMBER 2.9.1 cumulative update: 2.9 features plus orderbook panel divider and drag-coordinate correction at 80-150% UI zoom. Unsafe dividers are hidden. Trading, F-zone, scan, account, TOP5 logic and personal data preserved.",
   "replacements": []
 }
