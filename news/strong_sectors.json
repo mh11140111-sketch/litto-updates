@@ -1,0 +1,139 @@
+{
+  "type": "strong_sectors",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T18:24:32+09:00",
+  "source_label": "장마감 섹터 집계 · 참고용",
+  "market": {
+    "kospi": "5,238.44 (+1.93%)",
+    "kosdaq": "761.80 (+3.27%)"
+  },
+  "sectors": [
+    {
+      "rank": 0,
+      "label": "시장 주도",
+      "name": "반도체대형주",
+      "change_pct": "+1.36%",
+      "tag": "산업동향",
+      "issue": "2027년 AI 서버용 HBM·고성능 기판 수요 확대 기대",
+      "stocks": [
+        { "name": "SK스퀘어", "change_pct": "+2.32%", "price": "706,000", "value": "2,461억", "nxt": true, "flags": [] },
+        { "name": "SK하이닉스", "change_pct": "+2.12%", "price": "1,158,000", "value": "38,030억", "nxt": true, "flags": [] },
+        { "name": "삼성전자", "change_pct": "+0.90%", "price": "180,300", "value": "41,583억", "nxt": true, "flags": [] },
+        { "name": "삼성전기", "change_pct": "+0.11%", "price": "918,000", "value": "6,497억", "nxt": true, "flags": [] }
+      ]
+    },
+    {
+      "rank": 1,
+      "label": "01",
+      "name": "인공지능1",
+      "change_pct": "+22.25%",
+      "tag": "정부정책",
+      "issue": "청와대 2027년 AI 활용 확대·풀스택 수출 추진",
+      "stocks": [
+        { "name": "제논", "change_pct": "+29.97%", "price": "38,600", "value": "5,920억", "nxt": false, "flags": [] },
+        { "name": "인터엑스", "change_pct": "+27.23%", "price": "15,000", "value": "2,848억", "nxt": false, "flags": [] },
+        { "name": "노타", "change_pct": "+20.57%", "price": "23,500", "value": "1,217억", "nxt": true, "flags": [] },
+        { "name": "다비오", "change_pct": "+11.25%", "price": "16,410", "value": "1,486억", "nxt": false, "flags": [] }
+      ]
+    },
+    {
+      "rank": 2,
+      "label": "02",
+      "name": "재생에너지",
+      "change_pct": "+21.61%",
+      "tag": "정부정책",
+      "issue": "중국 2027년 태양광 생산능력 조절 추진에 저가 경쟁 완화 기대",
+      "stocks": [
+        { "name": "HD현대에너지솔루션", "change_pct": "+30.00%", "price": "111,800", "value": "1,215억", "nxt": false, "flags": [] },
+        { "name": "한화솔루션", "change_pct": "+22.25%", "price": "27,750", "value": "3,336억", "nxt": false, "flags": [] },
+        { "name": "OCI홀딩스", "change_pct": "+19.34%", "price": "237,000", "value": "2,059억", "nxt": true, "flags": [] },
+        { "name": "SK이터닉스", "change_pct": "+14.87%", "price": "37,850", "value": "643억", "nxt": false, "flags": [] }
+      ]
+    },
+    {
+      "rank": 3,
+      "label": "03",
+      "name": "우주항공1",
+      "change_pct": "+20.40%",
+      "tag": "기술개발",
+      "issue": "스페이스X 스타십 1·2단 첫 회수와 저궤도 위성 발사 확대 기대",
+      "stocks": [
+        { "name": "알멕", "change_pct": "+26.56%", "price": "71,000", "value": "402억", "nxt": false, "flags": [] },
+        { "name": "스피어", "change_pct": "+23.24%", "price": "31,550", "value": "1,326억", "nxt": false, "flags": [] },
+        { "name": "에이치브이엠", "change_pct": "+18.67%", "price": "89,000", "value": "694억", "nxt": true, "flags": [] },
+        { "name": "한화시스템", "change_pct": "+13.12%", "price": "79,300", "value": "1,723억", "nxt": true, "flags": [] }
+      ]
+    },
+    {
+      "rank": 4,
+      "label": "04",
+      "name": "2차전지1",
+      "change_pct": "+19.07%",
+      "tag": "산업동향",
+      "issue": "AI 전력난에 ESS 수요 급증…K배터리 3사 영업익 4배 전망",
+      "stocks": [
+        { "name": "서진시스템", "change_pct": "+29.94%", "price": "35,150", "value": "2,355억", "nxt": false, "flags": [] },
+        { "name": "알멕", "change_pct": "+26.56%", "price": "71,000", "value": "402억", "nxt": false, "flags": [] },
+        { "name": "삼성SDI", "change_pct": "+10.94%", "price": "466,500", "value": "6,551억", "nxt": true, "flags": [] },
+        { "name": "엘앤에프", "change_pct": "+8.82%", "price": "72,800", "value": "450억", "nxt": true, "flags": [] }
+      ]
+    },
+    {
+      "rank": 5,
+      "label": "05",
+      "name": "로봇1",
+      "change_pct": "+15.08%",
+      "tag": "산업동향",
+      "issue": "CES 2027 휴머노이드·로봇 사업 공개 기대",
+      "stocks": [
+        { "name": "노타", "change_pct": "+20.57%", "price": "23,500", "value": "1,217억", "nxt": true, "flags": [] },
+        { "name": "클로봇", "change_pct": "+15.38%", "price": "29,250", "value": "1,188억", "nxt": true, "flags": [] },
+        { "name": "에이엘로봇", "change_pct": "+13.06%", "price": "30,300", "value": "507억", "nxt": false, "flags": ["투자경고", "경고예고"] },
+        { "name": "KH바텍", "change_pct": "+11.32%", "price": "20,850", "value": "2,607억", "nxt": false, "flags": ["과열적출"] }
+      ]
+    },
+    {
+      "rank": 6,
+      "label": "06",
+      "name": "보안",
+      "change_pct": "+12.41%",
+      "tag": "정부정책",
+      "issue": "금융위, 금융권 양자내성암호 전환 추진",
+      "stocks": [
+        { "name": "제논", "change_pct": "+29.97%", "price": "38,600", "value": "5,920억", "nxt": false, "flags": [] },
+        { "name": "에스투더블유", "change_pct": "+11.26%", "price": "16,800", "value": "413억", "nxt": false, "flags": [] },
+        { "name": "엔키화이트햇", "change_pct": "+5.04%", "price": "110,500", "value": "7,431억", "nxt": false, "flags": [] },
+        { "name": "엑스게이트", "change_pct": "+3.38%", "price": "27,500", "value": "1,694억", "nxt": false, "flags": [] }
+      ]
+    },
+    {
+      "rank": 7,
+      "label": "07",
+      "name": "데이터센터 전력",
+      "change_pct": "+11.89%",
+      "tag": "산업동향",
+      "issue": "AI 데이터센터 증설에 전력 인프라 수요 확대 기대",
+      "stocks": [
+        { "name": "데스틴파워", "change_pct": "+26.05%", "price": "11,080", "value": "2,245억", "nxt": false, "flags": [] },
+        { "name": "지엔씨에너지", "change_pct": "+9.54%", "price": "32,150", "value": "147억", "nxt": true, "flags": [] },
+        { "name": "두산퓨얼셀", "change_pct": "+8.41%", "price": "30,300", "value": "227억", "nxt": true, "flags": [] },
+        { "name": "가온전선", "change_pct": "+3.56%", "price": "232,500", "value": "254억", "nxt": true, "flags": [] }
+      ]
+    },
+    {
+      "rank": 8,
+      "label": "08",
+      "name": "수소연료전지1",
+      "change_pct": "+20.61%",
+      "tag": "",
+      "issue": "미확인",
+      "stocks": [
+        { "name": "서진시스템", "change_pct": "+29.94%", "price": "35,150", "value": "2,355억", "nxt": false, "flags": [] },
+        { "name": "데스틴파워", "change_pct": "+26.05%", "price": "11,080", "value": "2,245억", "nxt": false, "flags": [] },
+        { "name": "SK이터닉스", "change_pct": "+14.87%", "price": "37,850", "value": "643억", "nxt": false, "flags": [] },
+        { "name": "금양그린파워", "change_pct": "+11.58%", "price": "9,730", "value": "195억", "nxt": false, "flags": [] }
+      ]
+    }
+  ],
+  "disclaimer": "투자 참고용 공개 자료이며 매매 책임은 본인에게 있습니다."
+}
