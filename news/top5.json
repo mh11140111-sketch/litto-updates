@@ -1,25 +1,25 @@
 {
   "date": "2026-12-30",
-  "status": "provisional",
-  "updated_at": "2026-12-30T15:01:02+09:00",
+  "status": "final",
+  "updated_at": "2026-12-30T15:30:04+09:00",
   "items": [
     {
       "rank": 1,
       "name": "데스틴파워",
       "code": "273940",
-      "price": 12250,
+      "price": 12100,
       "sector": "2차전지/ESS",
-      "score": 81,
+      "score": 80,
       "grade": "B",
       "parts": {
         "sector": 30.0,
         "value": 20.0,
-        "power": 15.732217573221757,
+        "power": 14.97907949790795,
         "signal": 15.0,
         "program": 0.0
       },
-      "program_ratio": null,
-      "value_eok": 2724.93,
+      "program_ratio": -0.7032089333579312,
+      "value_eok": 2764.47,
       "tags": [
         "주도주 종배",
         "주도주 상따",
@@ -29,68 +29,29 @@
       "reasons": [
         "주도섹터 30/30",
         "거래대금 20/25",
-        "종가힘 16/20",
+        "종가힘 15/20",
         "신호 15/15",
         "수급 0/10"
       ],
-      "risk": {
-        "version": 2,
-        "asof": "2026-12-30T14:54:35.887277+09:00",
-        "known": 40,
-        "min": 26,
-        "max": 86,
-        "grade": "unknown",
-        "factors": {
-          "close": {
-            "points": 16,
-            "detail": "고점 대비 하락 6.5% · 윗꼬리 비중 35.6%",
-            "known": 20
-          },
-          "late": {
-            "points": null,
-            "detail": "당일 14시 이후 완성 3분봉 없음 · 자동 차트 보완 대기",
-            "known": 0
-          },
-          "sector": {
-            "points": 10,
-            "detail": "2차전지 후보 4/4 상승 · 대금 대장 데스틴파워 등락 11.4% · 고점 이탈 6.5% (검색 후보 한정)",
-            "known": 20
-          },
-          "kki": {
-            "points": null,
-            "detail": "과거 급등 다음날 표본 1/5 부족",
-            "known": 0
-          },
-          "program": {
-            "points": null,
-            "detail": "당일 SOR 수급 수신 자료/시각 미확인",
-            "known": 0
-          },
-          "overheat": {
-            "points": null,
-            "detail": "당일 포함 일봉 20개 필요",
-            "known": 0
-          }
-        }
-      }
+      "risk": null
     },
     {
       "rank": 2,
       "name": "지니언스",
       "code": "263860",
-      "price": 87800,
+      "price": 88400,
       "sector": "보안",
-      "score": 76,
+      "score": 77,
       "grade": "B",
       "parts": {
         "sector": 26.0,
         "value": 23.0,
-        "power": 12.10204081632653,
+        "power": 12.46938775510204,
         "signal": 15.0,
-        "program": 0.0
+        "program": 0.23387704353533342
       },
-      "program_ratio": null,
-      "value_eok": 4223.93,
+      "program_ratio": 0.23387704353533342,
+      "value_eok": 4327.06,
       "tags": [
         "주도주 종배",
         "주도주 상따",
@@ -104,257 +65,100 @@
         "신호 15/15",
         "수급 0/10"
       ],
-      "risk": {
-        "version": 2,
-        "asof": "2026-12-30T14:54:35.887277+09:00",
-        "known": 65,
-        "min": 41,
-        "max": 76,
-        "grade": "unknown",
-        "factors": {
-          "close": {
-            "points": 19,
-            "detail": "고점 대비 하락 12.8% · 윗꼬리 비중 65.8%",
-            "known": 20
-          },
-          "late": {
-            "points": null,
-            "detail": "당일 14시 이후 완성 3분봉 없음 · 자동 차트 보완 대기",
-            "known": 0
-          },
-          "sector": {
-            "points": 10,
-            "detail": "보안 후보 2/2 상승 · 대금 대장 지니언스 등락 13.3% · 고점 이탈 12.8% (검색 후보 한정)",
-            "known": 20
-          },
-          "kki": {
-            "points": 4,
-            "detail": "과거 +5% 이상 상승 22회 · 익일 +1% 86.4% · +4% 59.1%",
-            "known": 15
-          },
-          "program": {
-            "points": null,
-            "detail": "당일 SOR 수급 수신 자료/시각 미확인",
-            "known": 0
-          },
-          "overheat": {
-            "points": 8,
-            "detail": "5일선 이격 14.4% · 20일선 이격 30.7% · 연속 상승 1일",
-            "known": 10
-          }
-        }
-      }
+      "risk": null
     },
     {
       "rank": 3,
-      "name": "서진시스템",
-      "code": "178320",
-      "price": 37750,
-      "sector": "2차전지",
-      "score": 73,
-      "grade": "C",
+      "name": "셀트리온",
+      "code": "068270",
+      "price": 232000,
+      "sector": "바이오",
+      "score": 77,
+      "grade": "B",
       "parts": {
-        "sector": 25.0,
-        "value": 17.0,
-        "power": 19.142857142857142,
+        "sector": 21.0,
+        "value": 20.0,
+        "power": 16.913043478260867,
         "signal": 12.0,
-        "program": 0.0
+        "program": 7.184007604590648
       },
-      "program_ratio": null,
-      "value_eok": 2001.89,
+      "program_ratio": 15.631984790818704,
+      "value_eok": 2724.67,
       "tags": [
         "주도주 종배",
         "종배 우선순위"
       ],
       "reasons": [
-        "주도섹터 25/30",
-        "거래대금 17/25",
-        "종가힘 19/20",
+        "주도섹터 21/30",
+        "거래대금 20/25",
+        "종가힘 17/20",
         "신호 12/15",
-        "수급 0/10"
+        "수급 7/10"
       ],
-      "risk": {
-        "version": 2,
-        "asof": "2026-12-30T14:54:35.887277+09:00",
-        "known": 65,
-        "min": 25,
-        "max": 60,
-        "grade": "unknown",
-        "factors": {
-          "close": {
-            "points": 2,
-            "detail": "고점 대비 하락 0.7% · 윗꼬리 비중 7.1%",
-            "known": 20
-          },
-          "late": {
-            "points": null,
-            "detail": "당일 14시 이후 완성 3분봉 없음 · 자동 차트 보완 대기",
-            "known": 0
-          },
-          "sector": {
-            "points": 10,
-            "detail": "2차전지 후보 4/4 상승 · 대금 대장 데스틴파워 등락 11.4% · 고점 이탈 6.5% (검색 후보 한정)",
-            "known": 20
-          },
-          "kki": {
-            "points": 5,
-            "detail": "과거 +5% 이상 상승 11회 · 익일 +1% 90.9% · +4% 45.5%",
-            "known": 15
-          },
-          "program": {
-            "points": null,
-            "detail": "당일 SOR 수급 수신 자료/시각 미확인",
-            "known": 0
-          },
-          "overheat": {
-            "points": 8,
-            "detail": "5일선 이격 22.0% · 20일선 이격 24.2% · 연속 상승 2일",
-            "known": 10
-          }
-        }
-      }
+      "risk": null
     },
     {
       "rank": 4,
-      "name": "인터엑스",
-      "code": "480200",
-      "price": 18500,
-      "sector": "AI",
-      "score": 72,
-      "grade": "C",
+      "name": "에코프로",
+      "code": "086520",
+      "price": 78900,
+      "sector": "2차전지",
+      "score": 77,
+      "grade": "B",
       "parts": {
-        "sector": 19.0,
-        "value": 20.0,
-        "power": 17.951219512195124,
-        "signal": 15.0,
-        "program": 0.0
+        "sector": 22.0,
+        "value": 17.0,
+        "power": 19.376623376623378,
+        "signal": 12.0,
+        "program": 6.160238721683886
       },
-      "program_ratio": null,
-      "value_eok": 2777.68,
+      "program_ratio": 17.67952255663223,
+      "value_eok": 1869.96,
       "tags": [
         "주도주 종배",
-        "주도주 상따",
-        "끼도주 종배",
         "종배 우선순위"
       ],
       "reasons": [
-        "주도섹터 19/30",
-        "거래대금 20/25",
-        "종가힘 18/20",
-        "신호 15/15",
-        "수급 0/10"
+        "주도섹터 22/30",
+        "거래대금 17/25",
+        "종가힘 19/20",
+        "신호 12/15",
+        "수급 6/10"
       ],
-      "risk": {
-        "version": 2,
-        "asof": "2026-12-30T14:54:35.887277+09:00",
-        "known": 40,
-        "min": 15,
-        "max": 75,
-        "grade": "unknown",
-        "factors": {
-          "close": {
-            "points": 10,
-            "detail": "고점 대비 하락 3.6% · 윗꼬리 비중 17.1%",
-            "known": 20
-          },
-          "late": {
-            "points": null,
-            "detail": "당일 14시 이후 완성 3분봉 없음 · 자동 차트 보완 대기",
-            "known": 0
-          },
-          "sector": {
-            "points": 5,
-            "detail": "AI 후보 2/2 상승 · 대금 대장 인터엑스 등락 23.3% · 고점 이탈 3.6% (검색 후보 한정)",
-            "known": 20
-          },
-          "kki": {
-            "points": null,
-            "detail": "과거 급등 다음날 표본 2/5 부족",
-            "known": 0
-          },
-          "program": {
-            "points": null,
-            "detail": "당일 SOR 수급 수신 자료/시각 미확인",
-            "known": 0
-          },
-          "overheat": {
-            "points": null,
-            "detail": "당일 포함 일봉 20개 필요",
-            "known": 0
-          }
-        }
-      }
+      "risk": null
     },
     {
       "rank": 5,
-      "name": "삼성SDI",
-      "code": "006400",
-      "price": 472000,
-      "sector": "2차전지",
-      "score": 72,
+      "name": "삼성바이오로직스",
+      "code": "207940",
+      "price": 1590000,
+      "sector": "바이오",
+      "score": 74,
       "grade": "C",
       "parts": {
-        "sector": 25.0,
-        "value": 20.0,
-        "power": 14.846153846153847,
-        "signal": 12.0,
-        "program": 0.0
+        "sector": 20.0,
+        "value": 17.0,
+        "power": 18.127659574468083,
+        "signal": 14.0,
+        "program": 5.025325646322594
       },
-      "program_ratio": null,
-      "value_eok": 2572.59,
+      "program_ratio": 19.94934870735481,
+      "value_eok": 2313.86,
       "tags": [
         "주도주 종배",
+        "주도주 상따",
         "종배 우선순위"
       ],
       "reasons": [
-        "주도섹터 25/30",
-        "거래대금 20/25",
-        "종가힘 15/20",
-        "신호 12/15",
-        "수급 0/10"
+        "주도섹터 20/30",
+        "거래대금 17/25",
+        "종가힘 18/20",
+        "신호 14/15",
+        "수급 5/10"
       ],
-      "risk": {
-        "version": 2,
-        "asof": "2026-12-30T14:54:35.887277+09:00",
-        "known": 65,
-        "min": 25,
-        "max": 60,
-        "grade": "unknown",
-        "factors": {
-          "close": {
-            "points": 4,
-            "detail": "고점 대비 하락 0.7% · 윗꼬리 비중 17.9%",
-            "known": 20
-          },
-          "late": {
-            "points": null,
-            "detail": "당일 14시 이후 완성 3분봉 없음 · 자동 차트 보완 대기",
-            "known": 0
-          },
-          "sector": {
-            "points": 10,
-            "detail": "2차전지 후보 4/4 상승 · 대금 대장 데스틴파워 등락 11.4% · 고점 이탈 6.5% (검색 후보 한정)",
-            "known": 20
-          },
-          "kki": {
-            "points": 8,
-            "detail": "과거 +5% 이상 상승 12회 · 익일 +1% 66.7% · +4% 25.0%",
-            "known": 15
-          },
-          "program": {
-            "points": null,
-            "detail": "당일 SOR 수급 수신 자료/시각 미확인",
-            "known": 0
-          },
-          "overheat": {
-            "points": 3,
-            "detail": "5일선 이격 6.4% · 20일선 이격 2.3% · 연속 상승 2일",
-            "known": 10
-          }
-        }
-      }
+      "risk": null
     }
   ],
   "shared_version": 1,
-  "snapshot_at": "2026-12-30T15:01:01+09:00"
+  "snapshot_at": "2026-12-30T15:30:01+09:00"
 }
